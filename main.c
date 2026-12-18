@@ -15,7 +15,7 @@ int main(void)
     int left = 0;
     int right = n - 1;
     int ans = -1;
-    while (left < right)
+    while (left <= right)
     {
         int mid = (left + right) / 2;
         if (arr[mid] == target)
@@ -23,7 +23,7 @@ int main(void)
             ans = mid;
             break;
         }
-        else if (arr[mid] < target)
+        else if (arr[mid] <= target)
         {
             left = mid + 1;
         }
